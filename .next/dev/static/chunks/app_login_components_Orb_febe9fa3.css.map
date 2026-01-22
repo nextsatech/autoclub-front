@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///home/samir/Escritorio/Creacion%20Gestion%20Horario/Area%20desarrollo/autoclub-frontend/app/login/components/Orb.css"],"sourcesContent":[".orb-container {\n  position: relative;\n  z-index: 0;\n  width: 100%;\n  height: 100%;\n}"],"names":[],"mappings":"AAAA"}}]
+}

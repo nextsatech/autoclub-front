@@ -1,0 +1,14 @@
+{
+  "/dashboard/admin/categories/page": "app/dashboard/admin/categories/page.js",
+  "/dashboard/admin/classes/page": "app/dashboard/admin/classes/page.js",
+  "/dashboard/admin/reservations/page": "app/dashboard/admin/reservations/page.js",
+  "/dashboard/admin/schedules/page": "app/dashboard/admin/schedules/page.js",
+  "/dashboard/admin/subjects/page": "app/dashboard/admin/subjects/page.js",
+  "/dashboard/admin/users/page": "app/dashboard/admin/users/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/student/curriculum/page": "app/dashboard/student/curriculum/page.js",
+  "/dashboard/student/reservations/page": "app/dashboard/student/reservations/page.js",
+  "/dashboard/student/schedule/page": "app/dashboard/student/schedule/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js"
+}

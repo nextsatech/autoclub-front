@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/student/layout,_N_T_/dashboard/student/schedule/layout,_N_T_/dashboard/student/schedule/page,_N_T_/dashboard/student/schedule"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/dashboard/student/schedule/__PAGE__",
+    "/dashboard/student/schedule",
+    "/dashboard/student",
+    "/dashboard",
+    "/_index",
+    "/_head"
+  ]
+}

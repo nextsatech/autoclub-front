@@ -1,0 +1,47 @@
+/* [project]/app/login/components/Orb.css [app-client] (css) */
+.orb-container {
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* [project]/app/login/components/RotatingText.css [app-client] (css) */
+.text-rotate {
+  white-space: pre-wrap;
+  flex-wrap: wrap;
+  display: flex;
+  position: relative;
+}
+
+.text-rotate-sr-only {
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  position: absolute;
+  overflow: hidden;
+}
+
+.text-rotate-word {
+  display: inline-flex;
+}
+
+.text-rotate-lines {
+  flex-direction: column;
+  width: 100%;
+  display: flex;
+}
+
+.text-rotate-element {
+  display: inline-block;
+}
+
+.text-rotate-space {
+  white-space: pre;
+}
+
+/*# sourceMappingURL=app_login_components_958a8e2e._.css.map*/

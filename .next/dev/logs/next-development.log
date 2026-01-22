@@ -1,0 +1,22 @@
+[00:00:01.272] Server  LOG     ✓ Ready in 1016ms
+[00:00:13.751] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:14.415] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:58.326] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:03:58.327] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:03:58.327] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:04:25.464] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:04:25.465] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:04:25.466] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:04:25.467] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:08:57.406] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:33.725] Browser ERROR   `value` prop on `%s` should not be null. Consider using an empty string to clear the component or `undefined` for uncontrolled components. input
+[00:13:33.725] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:14:58.435] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:20.635] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:17:20.635] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:17:20.635] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:17:20.635] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:17:20.635] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:17:20.635] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:17:20.635] Browser WARN    You are trying to animate y from "NaN%" to "-120%". "NaN%" is not an animatable value.. For more information and steps for solving, visit https://motion.dev/troubleshooting/value-not-animatable
+[00:41:18.205] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

@@ -1,0 +1,149 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/dashboard/admin/schedules/[id]",
+      "regex": "^/dashboard/admin/schedules/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/admin/schedules/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/categories",
+      "regex": "^/dashboard/admin/categories(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/categories(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/classes",
+      "regex": "^/dashboard/admin/classes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/classes(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/modules",
+      "regex": "^/dashboard/admin/modules(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/modules(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/reservations",
+      "regex": "^/dashboard/admin/reservations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/reservations(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/schedules",
+      "regex": "^/dashboard/admin/schedules(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/schedules(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/subjects",
+      "regex": "^/dashboard/admin/subjects(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/subjects(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/users",
+      "regex": "^/dashboard/admin/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/users(?:/)?$"
+    },
+    {
+      "page": "/dashboard/student/curriculum",
+      "regex": "^/dashboard/student/curriculum(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/student/curriculum(?:/)?$"
+    },
+    {
+      "page": "/dashboard/student/reservations",
+      "regex": "^/dashboard/student/reservations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/student/reservations(?:/)?$"
+    },
+    {
+      "page": "/dashboard/student/schedule",
+      "regex": "^/dashboard/student/schedule(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/student/schedule(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

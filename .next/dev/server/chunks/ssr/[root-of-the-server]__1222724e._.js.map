@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/samir/Escritorio/Creacion%20Gestion%20Horario/Area%20desarrollo/autoclub-frontend/app/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation';\n\nexport default function Home() {\n  // Redirige automáticamente al entrar a la raíz \"/\"\n  redirect('/login');\n}"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEe,SAAS;IACtB,mDAAmD;IACnD,IAAA,iMAAQ,EAAC;AACX"}}]
+}

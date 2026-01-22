@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/dashboard/admin/categories/page": "/dashboard/admin/categories",
+  "/dashboard/admin/classes/page": "/dashboard/admin/classes",
+  "/dashboard/admin/modules/page": "/dashboard/admin/modules",
+  "/dashboard/admin/reservations/page": "/dashboard/admin/reservations",
+  "/dashboard/admin/schedules/[id]/page": "/dashboard/admin/schedules/[id]",
+  "/dashboard/admin/schedules/page": "/dashboard/admin/schedules",
+  "/dashboard/admin/subjects/page": "/dashboard/admin/subjects",
+  "/dashboard/admin/users/page": "/dashboard/admin/users",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/student/curriculum/page": "/dashboard/student/curriculum",
+  "/dashboard/student/reservations/page": "/dashboard/student/reservations",
+  "/dashboard/student/schedule/page": "/dashboard/student/schedule",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/page": "/"
+}
